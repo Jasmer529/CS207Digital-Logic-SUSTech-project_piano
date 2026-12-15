@@ -1,2 +1,2 @@
 # CS207Digital-Logic-SUSTech-project_piano
-CS207数字逻辑课程期末项目，一个电子琴学习机的实现，104/100。
+CS207 Digital Logic Final Project: Implementation of an Electronic Keyboard Tutor，104/100。
